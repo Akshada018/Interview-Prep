@@ -5,9 +5,9 @@ public class ReverseArrayByTwoPointers {
         int[] arr = {10, 20, 30, 40, 50};
         int left = 0;
         int right = arr.length - 1;
-
+        int temp;
         while(left < right){
-            int temp = arr[left];
+            temp = arr[left];
             arr[left] = arr[right];
             arr[right] = temp;
 
@@ -15,5 +15,9 @@ public class ReverseArrayByTwoPointers {
             right--;
         }
 
+        for(int i = 0; i<arr.length; i++){
+            System.out.print(arr[i] + " ");
+
+        }
     }
 }
